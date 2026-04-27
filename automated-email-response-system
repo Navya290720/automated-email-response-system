@@ -1,0 +1,6 @@
+📁 automated-email-response-system
+ ├── main.py
+ ├── email_reader.py
+ ├── ai_reply.py
+ ├── requirements.txt
+ └── README.md
