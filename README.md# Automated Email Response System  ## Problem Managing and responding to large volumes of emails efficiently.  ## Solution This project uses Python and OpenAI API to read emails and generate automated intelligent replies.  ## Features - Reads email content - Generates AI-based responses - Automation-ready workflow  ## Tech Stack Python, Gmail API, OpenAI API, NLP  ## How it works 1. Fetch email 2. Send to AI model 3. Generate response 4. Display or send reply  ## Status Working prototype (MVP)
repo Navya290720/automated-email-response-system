@@ -1,0 +1,24 @@
+# Automated Email Response System
+
+## Problem
+Managing and responding to large volumes of emails efficiently.
+
+## Solution
+This project uses Python and OpenAI API to read emails and generate automated intelligent replies.
+
+## Features
+- Reads email content
+- Generates AI-based responses
+- Automation-ready workflow
+
+## Tech Stack
+Python, Gmail API, OpenAI API, NLP
+
+## How it works
+1. Fetch email
+2. Send to AI model
+3. Generate response
+4. Display or send reply
+
+## Status
+Working prototype (MVP)
